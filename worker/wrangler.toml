@@ -1,0 +1,11 @@
+name = "spend-api"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://theroundtable-byte.github.io"
+# BLOCKED_WORDS = "word1,word2"   # optional: leaderboard names containing these show as "Anonymous"
+
+[[kv_namespaces]]
+binding = "SPEND_KV"
+id = "PASTE_KV_NAMESPACE_ID_HERE"   # from: npx wrangler kv namespace create SPEND_KV
