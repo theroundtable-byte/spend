@@ -35,6 +35,7 @@ nameIn.value = localStorage.getItem("spend.name") || "";
 nameIn.addEventListener("input", () => localStorage.setItem("spend.name", nameIn.value));
 setAmount(amount);
 
+if (new URLSearchParams(location.search).has("reset")) { data.resetLocal(); localStorage.removeItem("spend.name"); nameIn.value = ""; history.replaceState(null, "", location.pathname); }
 /* ---------- copy / mode ---------- */
 if (!live) { $("ribbon").hidden = false; $("resetLocal").hidden = false; }
 $("fine").textContent = live
