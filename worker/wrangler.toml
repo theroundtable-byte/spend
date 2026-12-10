@@ -8,4 +8,4 @@ ALLOWED_ORIGIN = "https://theroundtable-byte.github.io"
 
 [[kv_namespaces]]
 binding = "SPEND_KV"
-id = "PASTE_KV_NAMESPACE_ID_HERE"   # from: npx wrangler kv namespace create SPEND_KV
+id = "dad591c5c03a4a98b01e0601bb99e6a6"   # from: npx wrangler kv namespace create SPEND_KV
