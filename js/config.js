@@ -8,7 +8,7 @@ window.SPEND_CONFIG = {
   // Paste your Stripe Payment Link here (https://buy.stripe.com/...).
   // Create it with "Customers choose what to pay". While this is "" the site
   // runs in DEMO MODE: rain + receipts work, NO money moves, and a banner says so.
-  paymentUrl: "",
+  paymentUrl: "https://buy.stripe.com/7sYdR9dNfddZaUNfjm3ks00",
 
   // 2) COUNTER + LEADERBOARD BACKEND ----------------------------------------
   // Base URL of the Cloudflare Worker in /worker (e.g. "https://spend-api.yourname.workers.dev").
