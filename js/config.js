@@ -13,7 +13,7 @@ window.SPEND_CONFIG = {
   // 2) COUNTER + LEADERBOARD BACKEND ----------------------------------------
   // Base URL of the Cloudflare Worker in /worker (e.g. "https://spend-api.yourname.workers.dev").
   // While this is "" the counter and leaderboard use clearly-labeled demo data.
-  apiUrl: "",
+  apiUrl: "https://spend-api.theroundtable-byte.workers.dev",
 
   // 3) SITE ------------------------------------------------------------------
   siteUrl: "https://theroundtable-byte.github.io/spend/",
